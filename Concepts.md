@@ -1,22 +1,22 @@
--Elevi
--Profesori
--Mediatizare a proiectelor
--Legea 544
--Transparenta
--Redirectionarea mesajelor
--Interactiune cu elevii
--Feedback processing
--echipa de conducere/legislatie(cu totul)(de interes pe sectiuni)
--Comunicarea cu presa
--Album foto
--Transparenta institutionala
--Promovarea proiecte
--Achizitii si licitatii
--Transparenta financiara
--Venit angajati pe functii
--Compartiment juridic
--"Dialoguri" intre diferite 
--Diferitele tipuri de invatamant
--Manuale scolare/Acces la educatie..
--Transferuri elevi
--Consiliere elevi
+- Elevi
+- Profesori
+- Mediatizare a proiectelor
+- Legea 544
+- Transparenta
+- Redirectionarea mesajelor
+- Interactiune cu elevii
+- Feedback processing
+- echipa de conducere/legislatie(cu totul)(de interes pe sectiuni)
+- Comunicarea cu presa
+- Album foto
+- Transparenta institutionala
+- Promovarea proiecte
+- Achizitii si licitatii
+- Transparenta financiara
+- Venit angajati pe functii
+- Compartiment juridic
+- "Dialoguri" intre diferite 
+- Diferitele tipuri de invatamant
+- Manuale scolare/Acces la educatie..
+- Transferuri elevi
+- Consiliere elevi
