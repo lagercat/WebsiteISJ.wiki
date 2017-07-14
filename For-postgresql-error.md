@@ -1,0 +1,1 @@
+https://askubuntu.com/questions/42013/problem-installing-and-configuring-postgresql
