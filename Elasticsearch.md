@@ -3,5 +3,5 @@
 
 # Stop elasticsearch:
 jps | grep Elasticsearch  
-outputs: <pid> <unimportant stuff>  
+outputs: `<pid> <unimportant stuff>  `   
 kill -SIGTERM <pid>  
